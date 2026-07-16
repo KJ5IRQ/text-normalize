@@ -1,5 +1,5 @@
 # Plan
 
-## 1. Build text normalizer
+## [x] 1. Build text normalizer (completed)
 
 - Report NFC and trailing-whitespace normalization differences.
